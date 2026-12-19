@@ -1,0 +1,5 @@
+parent: Video
+domain: Content
+type_description: A video published on Vimeo
+key_spec: ref_id
+index: [name, description, text, url, author_handle]

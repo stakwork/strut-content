@@ -1,0 +1,5 @@
+parent: SocialMediaPost
+domain: Content
+type_description: A post published on X (formerly Twitter)
+key_spec: ref_id
+index: [name, description, text, url, author_handle]
